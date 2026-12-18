@@ -1,0 +1,17 @@
+{
+  "name": "疯狂水世界 · 末日海上生存",
+  "short_name": "疯狂水世界",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#041d2f",
+  "theme_color": "#041d2f",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

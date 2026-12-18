@@ -1,0 +1,17 @@
+{
+  "name": "crazy-water-world-game",
+  "version": "1.0.0",
+  "description": "疯狂水世界 H5 网页版 + Capacitor 自动打包安卓 APK 项目",
+  "private": true,
+  "scripts": {
+    "preview": "npx serve www",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

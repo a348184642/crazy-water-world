@@ -1,0 +1,9 @@
+{
+  "appId": "com.crazywaterworld.game",
+  "appName": "疯狂水世界",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#041d2f"
+  }
+}
